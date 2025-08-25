@@ -28,6 +28,35 @@ go get github.com/coffeesipee/go-event-emitter
 	}
 
 	fmt.Println("num", num) // 2
+
+    e.Off("test")
 ```
 
+### Functions
 
+- `New(workerCount int) EventEmitter`
+
+    Create a new instance of event emitter.
+
+- `On(event string, handler EventHandler)`
+
+    Register an event handler.
+
+- `Off(event string)`
+
+    Unregister an event handler.
+
+- `Emit(event string, args ...any)`
+
+    Emit an event.
+
+- `Shutdown()`
+
+    Shutdown the event emitter.
+
+### Types
+
+- `EventEmitter`
+- `EventHandler`
+- `Handler`
+- `Job`
